@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "totalProcessed": 4,
+    "toCreate": 1,
+    "toUpdate": 2
+  },
+  "companies": [
+    {
+      "customerId": "f95a9b90-7e00-11f0-913c-e3355720f515",
+      "customerName": "PATRIMONIO EN FIDEICOMISO QUATRO OMEGA D LEG N 861 NO INSCRITO EN LA SMV DIRIGIDO A INVER INST",
+      "employees": {
+        "create": [
+          {
+            "data": {
+              "name": "FIORELLA",
+              "lastName": "LOPEZ",
+              "motherLastName": "LIZA",
+              "email": "fiduciario@acres-finance.com",
+              "mobile": "+51994647699",
+              "identityDocuments": [
+                {
+                  "type": "DNI",
+                  "number": "44955987"
+                }
+              ],
+              "employment": {
+                "position": "SUB GERENTE DE OPERACIONES"
+              },
+              "customerData": {
+                "id": "f95a9b90-7e00-11f0-913c-e3355720f515",
+                "ruc": "",
+                "email": "fiduciario@acres-finance.com"
+              },
+              "employeeType": "INDIVIDUAL",
+              "employeeRoles": [
+                "CONTACT"
+              ]
+            },
+            "from": [
+              "c8df33d0-844b-11f0-b096-f3b26de27d7f"
+            ]
+          }
+        ],
+        "update": [
+          {
+            "data": {
+              "name": "FIORELLA",
+              "lastName": "LOPEZ",
+              "motherLastName": "LIZA",
+              "email": "Flopez@acres-finance.com",
+              "mobile": "+51994647699",
+              "identityDocuments": [
+                {
+                  "type": "DNI",
+                  "number": "44955987"
+                }
+              ],
+              "birthday": "1988-02-12",
+              "birthCountry": "PE",
+              "nationality": "PE",
+              "residenceCountry": "PE",
+              "address": {
+                "street": "AV.CAMINO REAL 1281, OF 604",
+                "location": {
+                  "level1": "LIMA",
+                  "level3": "SAN_ISIDRO",
+                  "level2": "LIMA"
+                }
+              },
+              "employment": {
+                "startYear": "2025",
+                "employer": "ACRES SOCIEDAD TITULIZADORA S.A.",
+                "position": "SUBGERENTE DE OPERACIONES"
+              },
+              "education": {
+                "profession": "ECONOMISTA"
+              },
+              "pep": {
+                "status": "INACTIVE"
+              },
+              "canBuy": true,
+              "canSell": true,
+              "isSignatory": true,
+              "customerData": {
+                "id": "f95a9b90-7e00-11f0-913c-e3355720f515",
+                "ruc": "",
+                "email": "Flopez@acres-finance.com"
+              },
+              "employeeType": "INDIVIDUAL",
+              "employeeRoles": [
+                "LEGAL_REPRESENTATIVE"
+              ]
+            },
+            "existingEmployeeId": "4e86fb61-92b3-42b9-ae26-0b9a0775e402",
+            "from": [
+              "4f2ec8e0-8458-11f0-a12c-eff44fe8d018"
+            ]
+          },
+          {
+            "data": {
+              "name": "GIANINA",
+              "middleName": "PAOLA",
+              "lastName": "ZEGARRA",
+              "motherLastName": "VALDIVIA",
+              "email": "gzegarra@acres-finance.com",
+              "mobile": "+51940568970",
+              "identityDocuments": [
+                {
+                  "type": "DNI",
+                  "number": "10471494"
+                }
+              ],
+              "birthday": "1976-09-11",
+              "birthCountry": "PE",
+              "nationality": "PE",
+              "residenceCountry": "PE",
+              "address": {
+                "street": "AV.DEL PINAR 424 DPTO.201 URB.CHACARILLA DEL ESTANQUE",
+                "location": {
+                  "level1": "LIMA",
+                  "level3": "SAN_BORJA",
+                  "level2": "LIMA"
+                }
+              },
+              "employment": {
+                "startYear": "2024",
+                "employer": "ACRES SOCIEDAD TITULIZADORA S.A.",
+                "position": "GERENTE DE OPERACIONES"
+              },
+              "education": {
+                "profession": "CONTADORA"
+              },
+              "pep": {
+                "status": "INACTIVE"
+              },
+              "canBuy": true,
+              "canSell": true,
+              "isSignatory": true,
+              "customerData": {
+                "id": "f95a9b90-7e00-11f0-913c-e3355720f515",
+                "ruc": "",
+                "email": "gzegarra@acres-finance.com"
+              },
+              "employeeType": "INDIVIDUAL",
+              "employeeRoles": [
+                "LEGAL_REPRESENTATIVE"
+              ]
+            },
+            "existingEmployeeId": "40d80635-0094-41b9-9b62-65cc571bbb53",
+            "from": [
+              "4f3dbd00-8458-11f0-b37f-153bd1179170"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
